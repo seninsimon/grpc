@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package calculator;
+
+service CalculatorService {
+    rpc Add (AddRequest) returns (AddResponse);
+}
+
+message AddRequest{
+    int32 a = 1;
+    int32 b = 2;
+}
+
+message AddResponse{
+    int32 result = 1;
+}
+
+//this is like contract between client and server
+
